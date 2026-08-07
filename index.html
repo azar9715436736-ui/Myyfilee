@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Surprise 🎁</title>
+    <link rel="stylesheet" href="style.css">
+</head><body><div class="container">
+
+    <div id="startScreen">
+        <h1>🎁 A Surprise For You 🎁</h1>
+        <p>Something special is waiting...</p>
+
+        <button onclick="openSurprise()">
+            ✨ Open Surprise ✨
+        </button>
+    </div>
+
+    <div id="surprise" class="hidden">
+
+        <h1>💖 Surprise! 💖</h1>
+
+        <div class="photo-box">
+            <img src="images/photo.jpg" alt="Our Photo">
+        </div>
+
+        <h2>🌸 A Special Memory 🌸</h2>
+
+        <p class="message">
+            Some memories are special,
+            and this one will always be close to my heart. ❤️
+        </p>
+
+        <button onclick="createHearts()">
+            💕 More Surprise
+        </button>
+
+    </div>
+
+</div>
+
+<div id="hearts"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
