@@ -1,46 +1,63 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Surprise 🎁</title>
+
+    <title>My Special Friend ❤️</title>
+
     <link rel="stylesheet" href="style.css">
-</head><body><div class="container">
+</head>
 
-    <div id="startScreen">
-        <h1>🎁 A Surprise For You 🎁</h1>
-        <p>Something special is waiting...</p>
+<body>
 
-        <button onclick="openSurprise()">
-            ✨ Open Surprise ✨
-        </button>
-    </div>
+    <!-- Main Card -->
+    <div class="card">
 
-    <div id="surprise" class="hidden">
+        <h1>💖 A Special Message 💖</h1>
 
-        <h1>💖 Surprise! 💖</h1>
-
-        <div class="photo-box">
-            <img src="IMG-20260522-WA0013.jpg" alt="My Photo">
-        </div>
-
-        <h2>🌸 A Special Memory 🌸</h2>
-
-        <p class="message">
-            Some memories are special,
-            and this one will always be close to my heart. ❤️
+        <p id="message">
+            You are a very special friend in my life! 😊
         </p>
 
-        <button onclick="createHearts()">
-            💕 More Surprise
+        <!-- Photo -->
+        <img
+            src="IMG-20260522-WA0013.jpg"
+            alt="My Special Friend"
+            class="friend-photo"
+        >
+
+        <!-- Surprise Button -->
+        <button onclick="showSurprise()">
+            🎁 Open Surprise
+        </button>
+
+        <!-- Surprise Message -->
+        <div id="surprise" class="hidden">
+            <h2>✨ Surprise! ✨</h2>
+            <p>
+                Thank you for being a wonderful friend! ❤️
+                Our memories will always be special. 🥰
+            </p>
+        </div>
+
+        <!-- Music -->
+        <audio id="bgMusic" loop>
+            <source src="YOUR-MUSIC-FILENAME.mp3" type="audio/mpeg">
+        </audio>
+
+        <button onclick="playMusic()">
+            🎵 Play Music
+        </button>
+
+        <button onclick="pauseMusic()">
+            ⏸️ Pause Music
         </button>
 
     </div>
 
-</div>
-
-<div id="hearts"></div>
-
-<script src="script.js"></script>
+    <!-- JavaScript -->
+    <script src="script.js"></script>
 
 </body>
 </html>
